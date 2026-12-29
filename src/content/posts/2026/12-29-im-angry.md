@@ -15,7 +15,7 @@ They successfully started the de-skilling of programmers in the midst of
 one of the most chaotic and unstable periods in our industry. With just a simple prompt,
 you can materialize out of thin air a game,
 a new SaaS service,
-a native GUI programmer for your desktop,
+a native GUI program for your desktop,
 a fork of that library you've always wanted,
 or a totally new programming language.
 No design necessary, no need to understand how the code components fit together,
